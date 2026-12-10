@@ -274,70 +274,146 @@ function Workspace({ onHome, account, onLogout }) {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ data: dataset, reviews, threshold })); }
     catch { setToast('Could not save to this browser. Export your report to keep a copy.'); }
     return undefined;
-  }, [account?.id, cloudLoaded, cloudRecordId, dataset, reß_=¶‰ËkºwµçTÏÜÜ[HØØ][ÛÚÙ]Ü[ˆÛ\ÜÓ˜[YOH˜Ú\[YÙ[™HÏˆÜ[ÜÜ[Ù]ØØ][ÛÚ\™XÛÜ™Ï^Ù^Ù\[ÛœßHÏ]ˆÛ\ÜÓ˜[YOH˜Ú\Y›Ûİ\ˆÜ[“ØØ][ÛÜÜ[Ü[ÛÜ[Ûİ[H][\È™YYHXÚ\Ú[ÛÜÜ[Ù]ÜÙXİ[ÛƒBˆÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[Ûİ\˜ÙKZX[]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™È]Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ’S”U‘PÓÔ‘ÏÜÜ[‘]HÛİ\˜Ù\ÏÚÙ]]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH^X]ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]šY]Ê	Ù]IÊ_O“X[˜YÙOØ]ÛÙ]ÓØš™Xİ™[šY\ÊÓÕTÑWÓSQTÊK›X\
+  }, [account?.id, cloudLoaded, cloudRecordId, dataset, reviews, threshold]);
 
-ÚÙ^K˜[YWJHOˆ]ˆÛ\ÜÓ˜[YOHœÛİ\˜ÙKZX[\›İÈˆÙ^O^ÚÙ^_OÜ[ˆÛ\ÜÓ˜[YOHœÛİ\˜ÙKZX[[X\šÈÚÙ^HOOH	ÜØ[\ÉÈÈ	ø¡¥ÉÈˆÙ^HOOH	ÜİØÚÉÈÈ	ø¥©	Èˆ	ø¡á	ßOÜÜ[Ü[Û˜[Y_OØÛX[ÜÛİ\˜ÙPÛİ[ÖÚÙ^W_HÜÛİ\˜ÙPÛİ[ÖÚÙ^WHOOHHÈ	Ü™XÛÜ™	Èˆ	Ü™XÛÜ™ÉßOÜÛX[ÜÜ[HÛ\ÜÓ˜[YO^ÜÛİ\˜ÙPÛİ[ÖÚÙ^WHÈ	ØÛÛ›™XİY	Èˆ	ÉßOÜÛİ\˜ÙPÛİ[ÖÚÙ^WHÈ	Ô‘PQIÈˆ	ÑSTIßOÚOÙ]Š_OÜÙXİ[ÛÙ]ƒBˆÙ]ƒBˆÛ\ÜÓ˜[YOHÛÜšÜÜXÙKY›Ûİ›İHHÏˆØ[\H™XÛÜ™È\™HšXİ[Û˜[ˆØXØÛİ[È	Ö[İ\ˆÛÜšÜÜXÙHŞ[˜ÜÈÈİ\X˜\ÙK‰Èˆ	Ò[\ÜÈ[™™]šY]ÈXÚ\Ú[ÛœÈİ^H[ˆ\Èœ›İÜÙ\‹‰ßOÜƒBˆÏŸCBƒBˆİšY]ÈOOH	Ù^Ù\[ÛœÉÈ	‰ˆ]ˆÛ\ÜÓ˜[YOH™^Ù\[ÛœË[^[İ]ÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[[\]Y]YH]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™È]Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆÛÜ[Ûİ[HÔSˆ0­ÈÜ™]šY]ÙYÛİ[H‘U’QUÑQÜÜ[[›YÙÙY™XÛÜ™ÏÚÙ]]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH›İ][™KXXİ[ÛˆˆÛÛXÚÏ^Ù^Ü™\ÜO¸¡¤È^ÜÔÕØ]ÛÙ]^Ù\[Û•X›H™XÛÜ™Ï^Ùš[\™YH™]šY]ÜÏ^Ü™]šY]ÜßHXİ]™RY^ØXİ]™T™XÛÜ™ËšYHÛ”Ù[Xİ^ÜÙ]Xİ]™RYHÏÜÙXİ[Û™]šY]Ô[™[™XÛÜ™^ØXİ]™T™XÛÜ™H™]šY]Ï^ØXİ]™T™XÛÜ™È™]šY]ÜÖØXİ]™T™XÛÜ™šYHˆ[HÛ”™]šY]ĞÚ[™ÙO^İ\]T™]šY]ßHÛİY^Ğ›ÛÛX[ŠXØÛİ[
-_HÏÙ]ŸCBƒBˆİšY]ÈOOH	Ù]IÈ	‰ˆX[X[™XÛÜ™›Ü›HÛY^Ê\K›İÊHOˆÈÙ]]\Ù]
-İ\œ™[Oˆ
-È‹‹˜İ\œ™[İ\WNˆË‹‹˜İ\œ™[İ\WK›İ×HJJNÈÙ]Ø\İ
-	ÔÓÕTÑWÓSQTÖİ\W_H™XÛÜ™YY˜
-NÈ_HÛİY^Ğ›ÛÛX[ŠXØÛİ[
-_HÏŸCBˆİšY]ÈOOH	Ù]IÈ	‰ˆ]ˆÛ\ÜÓ˜[YOH™]K\YÙHÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[[\Ü\[™[]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™È]Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆÔÕˆSTÔ•ÜÜ[œš[™È[ˆHZ[HÛÜÙOÚ•\ØYÛ™Hš[H›ÜˆXXÚÛİ\˜ÙKˆXXÚ™]Èš[H™\XÙ\È]Ûİ\˜Ùx &\Èİ\œ™[™XÛÜ™ËÜÙ]Ü[ˆÛ\ÜÓ˜[YOH›ØØ[X˜YÙHHÏˆØXØÛİ[È	ÔÖSÑQÈÓÕQ	Èˆ	ÓÓˆTÈU’PÑIßOÜÜ[Ù]]ˆÛ\ÜÓ˜[YOHœÛİ\˜ÙKXØ\™[\İÓØš™XİšÙ^\ÊÓÕTÑWÓSQTÊK›X\
-\HOˆÛİ\˜ÙPØ\™Ù^O^İ\_H\O^İ\_HÛİ[^ÜÛİ\˜ÙPÛİ[Öİ\W_HÛ•\ØY^İ\ØYÛİ\˜Ù_HÛ•[\]O^ÙİÛ›ØY[\]_HÛİY^Ğ›ÛÛX[ŠXØÛİ[
-_HÏŠ_OÙ]]ˆÛ\ÜÓ˜[YOH™›Ü›X][›İH”™\]Z\™YÛÛ[[œÏØÓØš™Xİ™[šY\ÊÓÕTÑWÑ’QSÊK›X\
+  useEffect(() => {
+    if (!toast) return undefined;
+    const timer = window.setTimeout(() => setToast(''), 4200);
+    return () => window.clearTimeout(timer);
+  }, [toast]);
 
-İ\KšY[×JHOˆÙ^O^İ\_OÜ[ÔÓÕTÑWÓSQTÖİ\W_OÜÜ[ÛÙOÙšY[ßOØÛÙOÜŠ_OÙ]ÜÙXİ[Û\ÚYHÛ\ÜÓ˜[YOH™]KX\ÚYHÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[[\Ë\İ[[X\HÜ[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ’ÕÈ“QÔÈÓÔ’ÏÜÜ[“Û™HZ[HXİ\™K™YH™XÛÜ™ËÚ‘^XİY\ØYÙHÛÛY\Èœ›ÛHÛÛÜ[ÛœÈ[™™XÚ\H]X[]Y\Ëˆ™XÛÜ™Y\ØYÙHÛÛY\Èœ›ÛHÜ[š[™ÈİØÚË[]™\šY\È[™ÛÜÚ[™ÈÛİ[ËÜ]ˆÛ\ÜÓ˜[YOHœ[KY\]X][Ûˆ“ÔS’S‘ÈO»ï"ÏÚOˆ‘PÑRU‘QO¸¢$ÚOˆÓÔÒS‘ÈO»ï'OÚOˆ‘PÓÔ‘QTÑOÙ]]ˆÛ\ÜÓ˜[YOHœ[KY\]X][Ûˆ”ĞSTÈO°åÏÚOˆ‘PÒTHO»ï'OÚOˆVPÕQTÑOÙ]]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH^X]ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]šY]Ê	ÜÙ][™ÜÉÊ_OY\İ™]šY]È™\ÚÛ8¡¤Ø]ÛÜÙXİ[ÛÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[Ø[\K\[™[Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ•–HHÓÔ’ÔÔPÑOÜÜ[Ï”™\İÜ™HØ[\H™XÛÜ™ÏÚÏ”™\XÙHİ\œ™[[\ÜÈ[™™]šY]Èİ]\Ù\ÈÚ]šXİ[Û˜[^[\H]KÜ]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH›İ][™KXXİ[ÛˆˆÛÛXÚÏ^Ü™\Ù]Ø[\_O”™\İÜ™HØ[\HÛÜšÜÜXÙOØ]ÛÜÙXİ[ÛØ\ÚYOÙ]ŸCBƒBˆİšY]ÈOOH	Ü™\ÜÉÈ	‰ˆÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[™\Ü\[™[]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™È]Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆÕT”‘S•ÓÔ’ÔÔPÑOÜÜ[’[™[ÜH^Ù\[Ûˆ™\ÜÚ’[˜ÛY\ÈÛİ\˜ÙH]šY[˜ÙK˜\šX[˜ÙHØ[İ[][ÛœÈ[™Hİ\œ™[™]šY]Èİ]KÜÙ]]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOHœš[X\KXXİ[ÛˆˆÛÛXÚÏ^Ù^Ü™\ÜO¸¡¤ÈİÛ›ØYÔÕØ]ÛÙ]^Ù\[Û•X›H™XÛÜ™Ï^Ùš[\™YH™]šY]ÜÏ^Ü™]šY]ÜßHXİ]™RY^ØXİ]™RYHÛ”Ù[Xİ^ÚYOˆÈÙ]Xİ]™RY
-Y
-NÈÙ]šY]Ê	Ù^Ù\[ÛœÉÊNÈ_HÏÛ\ÜÓ˜[YOHœ™\Ü[›İH•H^ÜYš[HÛÛZ[œÈHš[\™Y^Ù\[Ûˆ\İÛ›KÜÜÙXİ[ÛŸCBƒBˆİšY]ÈOOH	Ú[	È	‰ˆ]ˆÛ\ÜÓ˜[YOHš[YÜšYÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[[XØ\™Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ‘ÑUÕT•QÜÜ[”Ù]\[İ\ˆ[™[ÜH™]šY]ÏÚÛOYØØ][ÛœÈ[™İØÚÈÛİ[ËØˆ[\ˆHİØÚÈ™XÛÜ™ÈØ]š[™È]Ü™X]\ÈHØØ][Ûˆ[™][H[ˆ[İ\ˆÛÜšÜÜXÙKÛOOYØ[\È[™[]™\H™XÛÜ™ËØˆ™]\ÙHHØ[YH]KØØ][Û‹][H[™[š]ÛÈ™XÛÜ™ÈX]ÚÛOO”™]šY]È^Ù\[ÛœËØˆY\İH™\ÚÛ\ÜÚYÛˆHX[˜YÙ\ˆ[™™XÛÜ™HXÚ\Ú[Û‹ÛOÛÛ]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOHœš[X\KXXİ[ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]šY]Ê	Ù]IÊ_O»ï"ÈÙ]\ØØ][ÛœÈ	ˆ[™[ÜOØ]ÛÜÙXİ[ÛÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[[XØ\™Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ’S	ˆÕTÔ•ÜÜ[“™YY[Ù][™È\ÏÚ•\ÙHÛÛXİœ›ÛHH›ÙXİ›Ûİ\ˆÈ™XXÚİ\ÜˆÛ¸ &][˜ÛYH\ÜİÛÜ™ÈÜˆÙ[œÚ]]™Hİ\İÛY\ˆ]Z[ËÜ]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH›İ][™KXXİ[ÛˆˆÛÛXÚÏ^Ê
-HOˆÈÚ[™İË›ØØ][Û‹š\ÚH	ÈËØÛÛXİ	ÎÈ_OÛÛXİİ\Ü8¡¤Ø]Û]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH^X]ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]šY]Ê	ÜÙ][™ÜÉÊ_O“Ü[ˆ™]šY]È[\ÏØ]ÛÜÙXİ[ÛÙ]ŸCBˆİšY]ÈOOH	ÜÙ][™ÜÉÈ	‰ˆ]ˆÛ\ÜÓ˜[YOHœÙ][™ÜËYÜšYÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[™\ÚÛ\[™[Ü[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ‘VÑTSÓˆ‘TÒÓÜÜ[•Ú[ˆÚİ[\ØYÙH™H›YÙÙYÏÚ‘›YÈ[ˆ][HÚ[ˆ™XÛÜ™Y\ØYÙHY™™\œÈœ›ÛH^XİY\ØYÙHH\È[[İ[Üˆ[Ü™Kˆ[›ÚXÙH[™[]™\HZ\ÛX]Ú\È[™Z\ÜÚ[™È™XÛÜ™È\™H[Ø^\È›YÙÙYÜX™[Û\ÜÓ˜[YOH™\ÚÛXÛÛ›Û[œ]\OHœ˜[™ÙHˆZ[HŒHˆX^HŒÌˆ˜[YO^İ™\ÚÛHÛÚ[™ÙO^Ù]™[OˆÙ]™\ÚÛ
-[X™\Š]™[\™Ù]˜[YJJ_HÏÜ[İ™\ÚÛIOÜÜ[ÛX™[]ˆÛ\ÜÓ˜[YOH™\ÚÛ\ØØ[HÜ[ŒIH0­ÈÙ[œÚ]]™OÜÜ[Ü[ŒÌ	H0­ÈİšXİÜÜ[Ù]]ˆÛ\ÜÓ˜[YOH™\ÚÛ\™\İ[Ü[‘^Ù\[ÛœÈ]\È™\ÚÛÜÜ[Ù^Ù\[ÛœË›[™İOØÙ]ÜÙXİ[ÛÙXİ[ÛˆÛ\ÜÓ˜[YOHœ[™[ÛÜšÜÜXÙK\Ù][™ÜÈÜ[ˆÛ\ÜÓ˜[YOHœ[™[ZÚXÚÙ\ˆ•ÓÔ’ÔÔPÑOÜÜ[ØXØÛİ[È	ĞÛİY]H	ˆš]˜XŞIÈˆ	ÓØØ[]H	ˆš]˜XŞIßOÚ[ØXØÛİ[ÈO”Ûİ\˜ÙHš[\È\™H™XY[ˆ\Èœ›İÜÙ\ˆ[™Ø]™YÈ[İ\ˆİ\X˜\ÙHÛÜšÜÜXÙKÛOO–[İ\ˆXØÛİ[Ø[ˆXØÙ\ÜÈ]ÈİÛˆÛÜšÜÜXÙH™XÛÜ™ÛOO“›È™\İ]\˜[ÔÈÜˆİ\Y\ˆŞ\İ[H\ÈÛÛ›™XİYÛOÏˆˆO”Ûİ\˜ÙHš[\È\™H™XY[ˆ\Èœ›İÜÙ\‹ÛOO”™]šY]Èİ]\Ù\È\™HØ]™Y[ˆØØ[œ›İÜÙ\ˆİÜ˜YÙKÛOO”ÚYÛˆ[ˆÚ]İ\X˜\ÙHÈŞ[˜ÈXÜ›ÜÜÈ]šXÙ\ËÛOÏŸOİ[]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YOH›İ][™KXXİ[ÛˆˆÛÛXÚÏ^Ü™\Ù]Ø[\_O”™\İÜ™HØ[\HÛÜšÜÜXÙOØ]ÛÜÙXİ[ÛÙ]ŸCBˆÜÙXİ[ÛƒBˆ›Ûİ\ˆÛ\ÜÓ˜[YOH›YØ[]ÛÜšÜÜXÙKY›Ûİ\ˆÜ[X\šÏ–ÓYØ[\Ú[™\ÜÈ˜[YWOÛX\šÏˆ0­ÈX\šÏ–Ñ[\Ú[™\ÜÈY™\Ü×OÛX\šÏÜÜ[Ü[H™YHˆËÜš]˜XŞHˆ\™Ù]H—Ø›[šÈˆ™[H››Ü™Y™\œ™\ˆ”š]˜XŞOØOH™YHˆËİ\›\Èˆ\™Ù]H—Ø›[šÈˆ™[H››Ü™Y™\œ™\ˆ•\›\ÏØOH™YHˆËÜ™Y[™ˆ\™Ù]H—Ø›[šÈˆ™[H››Ü™Y™\œ™\ˆ”™Y[™ÏØOH™YHˆËØX›İ]ˆ\™Ù]H—Ø›[šÈˆ™[H››Ü™Y™\œ™\ˆX›İ]ØOH™YHˆËØÛÛXİˆ\™Ù]H—Ø›[šÈˆ™[H››Ü™Y™\œ™\ˆÛÛXİØOH™YHˆËÜšXÚ[™Èˆ\™Ù]H—Ø›[šÈˆ™[H››Ü™Y™\œ™\ˆ”šXÚ[™ÏØOÜÜ[Ù›Ûİ\ƒBˆÛXZ[ƒBˆİØ\İ	‰ˆ]ˆÛ\ÜÓ˜[YOHØ\İˆ›ÛOHœİ]\ÈHÏİØ\İOÙ]ŸCBˆÙ]ÃBŸCBƒB™^ÜY˜][[˜İ[Ûˆ\
+  const exceptions = useMemo(() => calculateExceptions(dataset, threshold).map(record => ({
+    ...record,
+    ...reviews[record.id],
+    status: reviews[record.id]?.status ?? 'open',
+  })), [dataset, threshold, reviews]);
+  const filtered = useMemo(() => exceptions.filter(record =>
+    (location === 'all' || record.location === location) &&
+    `${record.item} ${record.location} ${record.date} ${record.reasons.join(' ')}`.toLowerCase().includes(search.toLowerCase().trim())
+  ), [exceptions, location, search]);
+  const activeRecord = filtered.find(record => record.id === activeId) ?? filtered[0] ?? null;
+  const openCount = exceptions.filter(record => record.status !== 'reviewed').length;
+  const reviewedCount = exceptions.filter(record => record.status === 'reviewed').length;
+  const missingCount = exceptions.filter(record => record.missing.length || record.unitMismatch).length;
+  const locationCount = new Set(exceptions.filter(record => record.status !== 'reviewed').map(record => record.location)).size;
+  const sourceCounts = Object.fromEntries(Object.entries(dataset).map(([key, rows]) => [key, rows.length]));
+  const locationOptions = [...new Set(exceptions.map(record => record.location))].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  const hasImports = Object.values(sourceCounts).some(count => count > 0);
 
-HÃBˆÛÛœİÜØÜ™Y[‹Ù]ØÜ™Y[—HH\ÙTİ]J	Û[™[™ÉÊNÃBˆÛÛœİÜYÙKÙ]YÙWHH\ÙTİ]J
+  if (account && !cloudLoaded) return <div className="auth-loading"><img src="/brand/next-action-studio-icon-dark.svg" alt="" /><span>Connecting your secure workspaceâ€¦</span></div>;
+  if (account && cloudError) return <main className="auth-page"><header className="auth-top"><button type="button" className="auth-brand" onClick={onHome}><img src="/brand/next-action-studio-icon-dark.svg" alt="" /><span>next action<small>INVENTORY REVIEW</small></span></button><button type="button" className="auth-back" onClick={onLogout}>Sign out</button></header><section className="auth-card"><span className="auth-kicker">WORKSPACE CONNECTION ISSUE</span><h1>Your saved data is safe.</h1><p>The workspace could not be loaded from Supabase: {cloudError}</p><button type="button" className="auth-submit" onClick={() => setCloudAttempt(value => value + 1)}>Retry connection <span>â†»</span></button><small className="auth-local-note">We have not opened a sample workspace over your account data.</small></section></main>;
 
-HOˆÚ[™İË›ØØ][Û‹š\Úœİ\ÕÚ]
-	ÈËÉÊHÈÚ[™İË›ØØ][Û‹š\ÚœÛXÙJŠHˆ	ÉÊNÃBˆÛÛœİØXØÛİ[Ù]XØÛİ[HH\ÙTİ]J[
-NÃBˆÛÛœİØ]]ÚXÚÙYÙ]]]ÚXÚÙYHH\ÙTİ]J˜[ÙJNÃBˆÛÛœİÜ\ÜİÛÜ™™XÛİ™\KÙ]\ÜİÛÜ™™XÛİ™\WHH\ÙTİ]J˜[ÙJNÃBƒBˆ\ÙQY™™Xİ
+  const updateReview = (id, change) => setReviews(current => ({ ...current, [id]: { ...current[id], ...change } }));
+  const uploadSource = (type, rows) => {
+    setDataset(current => ({ ...current, [type]: rows }));
+    setActiveId('');
+    setToast(`${SOURCE_NAMES[type]} source replaced with ${rows.length} rows.`);
+  };
+  const downloadTemplate = type => saveFile(`${type}-template.csv`, CSV_TEMPLATES[type]);
+  const exportReport = () => {
+    const exportRows = filtered.map(record => ({ ...record, reviewed: record.status === 'reviewed' }));
+    saveFile('inventory-exceptions.csv', exceptionsToCsv(exportRows));
+    setToast('Exception report exported.');
+  };
+  const resetSample = () => {
+    if (!window.confirm('Replace imported records and review statuses with the sample workspace?')) return;
+    setDataset(SAMPLE_DATA);
+    setReviews({});
+    setThreshold(8);
+    setActiveId('');
+    setLocation('all');
+    setSearch('');
+    setToast('Sample workspace restored.');
+  };
 
+  const title = {
+    overview: 'Overview',
+    exceptions: 'Exception review',
+    data: 'Manage data',
+    reports: 'Reports',
+    settings: 'Review rules',
+    help: 'Help & setup',
+  }[view];
 
-HOˆÃBˆYˆ
-\İ\X˜\ÙJHÈÙ]]]ÚXÚÙY
-YJNÈ™]\›ˆ[™Yš[™YÈCBˆÛÛœİÈ]NˆÈİXœØÜš\[ÛˆHHHİ\X˜\ÙK˜]]›Û]]İ]PÚ[™ÙJ
-Ù]™[Ù\ÜÚ[ÛŠHOˆÃBˆÙ]XØÛİ[
-Ù\ÜÚ[ÛË\Ù\ˆÏÈ[
-NÃBˆYˆ
-Ù]™[OOH	ÔTÔÕÓÔ‘Ô‘PÓÕ‘T–IÊHÈÙ]\ÜİÛÜ™™XÛİ™\JYJNÈÙ]ØÜ™Y[Š	Ø]]	ÊNÈCBˆYˆ
-Ù]™[OOH	ÔÒQÓ‘QÓÕU	ÊHÈÙ]\ÜİÛÜ™™XÛİ™\J˜[ÙJNÈÙ]ØÜ™Y[Š	Û[™[™ÉÊNÈCBˆÙ]]]ÚXÚÙY
-YJNÃBˆJNÃBˆ™]\›ˆ
+  return <div className="app-shell">
+    <aside className="sidebar">
+      <a className="brand" href="#top" onClick={event => { event.preventDefault(); onHome(); }}><img src="/brand/next-action-studio-icon-dark.svg" alt="" /><span>next action<small>INVENTORY REVIEW</small></span></a>
+      <div className="sidebar-label">WORKSPACE</div>
+      <nav className="side-nav" aria-label="Workspace">
+        {NAV_ITEMS.map(item => <button type="button" key={item.id} aria-label={item.label} className={view === item.id ? 'active' : ''} onClick={() => setView(item.id)}><i>{item.icon}</i><span>{item.label}</span>{item.id === 'exceptions' && openCount > 0 && <b className="nav-count">{openCount}</b>}</button>)}
+      </nav>
+      <div className="sidebar-bottom"><div className="workspace-status"><i /> {account ? syncState.toUpperCase() : 'LOCAL WORKSPACE'}</div><button type="button" onClick={() => setView('help')}><i>?</i><span>Help & setup</span></button><div className="user-chip"><span className="user-avatar">NA</span><span><b>{account?.user_metadata?.name || account?.email || 'Restaurant team'}</b><small>{account ? 'Supabase account' : 'Operations workspace'}</small></span>{account ? <button type="button" className="user-menu user-menu-button" aria-label="Sign out" onClick={onLogout}>â†—</button> : <span className="user-menu">âŒ„</span>}</div></div>
+    </aside>
 
-HOˆİXœØÜš\[Û‹[œİXœØÜšX™J
-NÃBˆK×JNÃBƒBˆ\ÙQY™™Xİ
+    <main className="main-shell">
+      <header className="topbar"><div className="breadcrumb"><span>Workspace</span><i>/</i><b>{title}</b></div><div className="topbar-actions"><button type="button" className="icon-button" aria-label="Notifications" onClick={() => setToast(openCount ? `${openCount} exception${openCount === 1 ? '' : 's'} need review.` : 'No open exceptions.')}>â™§{openCount > 0 && <i />}</button><span className="topbar-divider" /><button type="button" className="account-button" onClick={() => account ? onLogout() : setView('settings')}><span className="user-avatar">NA</span><span><b>{account?.user_metadata?.name || 'Operations'}</b><small>{account?.email || 'Restaurant workspace'}</small></span><span>âŒ„</span></button></div></header>
 
+      <section className="page-content">
+          <div className="page-heading"><div><span className="page-kicker">NEXT ACTION / INVENTORY</span><h1>{view === 'overview' ? 'Good morning, team' : title}</h1><p>{view === 'overview' ? 'A clear view of the records that need a managerâ€™s attention.' : view === 'exceptions' ? 'Compare the source records, assign a reviewer and record the decision.' : view === 'data' ? 'Add locations and inventory manually or import records from CSV.' : view === 'reports' ? 'Review your flagged records and export a working report.' : view === 'help' ? 'Set up locations, inventory records and workspace preferences.' : 'Set the variance threshold that sends an item to human review.'}</p></div><div className="heading-actions"><span className="date-chip">{account ? `â—Œ  ${syncState.toUpperCase()}` : 'â—·  DAILY CLOSE'}</span><button type="button" className="primary-action" onClick={() => setView('data')}>ï¼‹ Import records</button></div></div>
 
-HOˆÃBˆÛÛœİŞ[˜ÔYÙHH
+        <div className="workspace-toolbar"><label className="search-box"><span>âŒ•</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Search items, locations or flags" aria-label="Search inventory exceptions" /></label><label className="toolbar-select"><span>LOCATION</span><select value={location} onChange={event => setLocation(event.target.value)}><option value="all">All locations</option>{locationOptions.map(value => <option key={value} value={value}>{/^location\s/i.test(value) ? value : `Location ${value}`}</option>)}</select></label><button type="button" className="outline-action" onClick={exportReport}>â†“ Export report</button></div>
 
-HOˆÙ]YÙJÚ[™İË›ØØ][Û‹š\Úœİ\ÕÚ]
-	ÈËÉÊHÈÚ[™İË›ØØ][Û‹š\ÚœÛXÙJŠHˆ	ÉÊNÃBˆÚ[™İË˜Y]™[\İ[™\Š	Ú\ÚÚ[™ÙIËŞ[˜ÔYÙJNÃBˆ™]\›ˆ
+        {view === 'overview' && <>
+          <div className="metric-grid">
+            <article className="metric-card metric-primary"><div className="metric-top"><span>OPEN EXCEPTIONS</span><i>!</i></div><b>{String(openCount).padStart(2, '0')}</b><small><span className="metric-dot orange" /> Across {locationCount} locations</small></article>
+            <article className="metric-card"><div className="metric-top"><span>NEEDS SOURCE CHECK</span><i>â†—</i></div><b>{String(missingCount).padStart(2, '0')}</b><small><span className="metric-dot yellow" /> Missing or mismatched data</small></article>
+            <article className="metric-card"><div className="metric-top"><span>REVIEWED</span><i>âœ“</i></div><b>{String(reviewedCount).padStart(2, '0')}</b><small><span className="metric-dot green" /> Decisions saved here</small></article>
+            <article className="metric-card"><div className="metric-top"><span>SOURCE RECORDS</span><i>â–¤</i></div><b>{Object.values(sourceCounts).reduce((sum, count) => sum + count, 0)}</b><small><span className="metric-dot dark" /> {hasImports ? 'Loaded in this workspace' : 'No source records loaded'}</small></article>
+          </div>
 
-HOˆÚ[™İËœ™[[İ™Q]™[\İ[™\Š	Ú\ÚÚ[™ÙIËŞ[˜ÔYÙJNÃBˆK×JNÃBƒBˆYˆ
-YÙJH™]\›ˆYØ[YÙ\ÈYÙO^ÜYÙ_HÏÛÛÚÚYPÛÛœÙ[ÏÏÃBˆYˆ
-X]]ÚXÚÙY
-H™]\›ˆ]ˆÛ\ÜÓ˜[YOH˜]][ØY[™È[YÈÜ˜ÏH‹Øœ˜[™Û™^XXİ[Û‹\İY[ËZXÛÛ‹Y\šËœİ™Èˆ[HˆˆÏÜ[“ØY[™ÈÛÜšÜÜXÙx )ÜÜ[Ù]ÛÛÚÚYPÛÛœÙ[ÏÏÃBˆYˆ
-ØÜ™Y[ˆOOH	İÛÜšÜÜXÙIÊH™]\›ˆÛÜšÜÜXÙHÛ’ÛYO^Ê
-HOˆÙ]ØÜ™Y[Š	Û[™[™ÉÊ_HXØÛİ[^ØXØÛİ[HÛ“ÙÛİ]^Ø\Ş[˜È
+          <div className="overview-grid">
+            <section className="panel activity-panel"><div className="panel-heading"><div><span className="panel-kicker">ACTION QUEUE</span><h2>Recent exceptions <span>{filtered.length}</span></h2></div><button type="button" className="text-button" onClick={() => setView('exceptions')}>View queue <span>â†’</span></button></div>
+              <ExceptionTable records={filtered.slice(0, 5)} reviews={reviews} activeId={activeRecord?.id} onSelect={id => { setActiveId(id); setView('exceptions'); }} compact />
+            </section>
+            <div className="overview-side"><section className="panel chart-panel"><div className="panel-heading"><div><span className="panel-kicker">OPEN ITEMS</span><h2>By location</h2></div><span className="chart-legend"><i /> Open</span></div><LocationChart records={exceptions} /><div className="chart-footer"><span>Location</span><span>{openCount} items need a decision</span></div></section>
+              <section className="panel source-health"><div className="panel-heading"><div><span className="panel-kicker">INPUT RECORDS</span><h2>Data sources</h2></div><button type="button" className="text-button" onClick={() => setView('data')}>Manage</button></div>{Object.entries(SOURCE_NAMES).map(([key, name]) => <div className="source-health-row" key={key}><span className="source-health-mark">{key === 'sales' ? 'â†—' : key === 'stock' ? 'â–¤' : 'â‡„'}</span><span><b>{name}</b><small>{sourceCounts[key]} {sourceCounts[key] === 1 ? 'record' : 'records'}</small></span><i className={sourceCounts[key] ? 'connected' : ''}>{sourceCounts[key] ? 'READY' : 'EMPTY'}</i></div>)}</section></div>
+          </div>
+          <p className="workspace-footnote"><i /> Sample records are fictional. {account ? 'Your workspace syncs to Supabase.' : 'Imports and review decisions stay in this browser.'}</p>
+        </>}
 
-HOˆÈ]ØZ]ÚYÛ“İ]
+        {view === 'exceptions' && <div className="exceptions-layout"><section className="panel full-queue"><div className="panel-heading"><div><span className="panel-kicker">{openCount} OPEN Â· {reviewedCount} REVIEWED</span><h2>All flagged records</h2></div><button type="button" className="outline-action" onClick={exportReport}>â†“ Export CSV</button></div><ExceptionTable records={filtered} reviews={reviews} activeId={activeRecord?.id} onSelect={setActiveId} /></section><ReviewPanel record={activeRecord} review={activeRecord ? reviews[activeRecord.id] : null} onReviewChange={updateReview} cloud={Boolean(account)} /></div>}
 
-NÈÙ]XØÛİ[
-[
-NÈÙ]ØÜ™Y[Š	Û[™[™ÉÊNÈ_HÏÛÛÚÚYPÛÛœÙ[ÏÏÃBˆYˆ
-ØÜ™Y[ˆOOH	Ø]]	ÊH™]\›ˆ]]ØÜ™Y[ˆ™XÛİ™\O^Ü\ÜİÛÜ™™XÛİ™\_HÛ˜XÚÏ^Ê
-HOˆÈÙ]\ÜİÛÜ™™XÛİ™\J˜[ÙJNÈÙ]ØÜ™Y[Š	Û[™[™ÉÊNÈ_HÛ]][XØ]Y^İ\Ù\ˆOˆÈÙ]\ÜİÛÜ™™XÛİ™\J˜[ÙJNÈÙ]XØÛİ[
-\Ù\ŠNÈÙ]ØÜ™Y[Š	İÛÜšÜÜXÙIÊNÈ_HÛ”™XÛİ™\PÛÛ\]O^İ\Ù\ˆOˆÈÙ]\ÜİÛÜ™™XÛİ™\J˜[ÙJNÈÙ]XØÛİ[
-\Ù\ŠNÈÙ]ØÜ™Y[Š	İÛÜšÜÜXÙIÊNÈ_HÛ•TØ[\O^Ê
-HOˆÈÙ]\ÜİÛÜ™™XÛİ™\J˜[ÙJNÈÙ]ØÜ™Y[Š	İÛÜšÜÜXÙIÊNÈ_HÏÛÛÚÚYPÛÛœÙ[ÏÏÃBˆ™]\›ˆ[™[™ÔYÙHÛ•TØ[\O^Ê
-HOˆÈÚ[™İË[X[ZOË˜XÚÊ	ÜØ[\WİÛÜšÜÜXÙWÛÜ[™Y	ÊNÈÙ]ØÜ™Y[Š	İÛÜšÜÜXÙIÊNÈ_HÛ”ÚYÛ’[^Ê
-HOˆÈÚ[™İË[X[ZOË˜XÚÊ	ÜÚYÛ—Ú[—ÛÜ[™Y	ÊNÈÙ]ØÜ™Y[Š	Ø]]	ÊNÈ_HÏÛÛÚÚYPÛÛœÙ[ÏÏÃBŸCB
+        {view === 'data' && <ManualRecordForm onAdd={(type, row) => { setDataset(current => ({ ...current, [type]: [...current[type], row] })); setToast(`${SOURCE_NAMES[type]} record added.`); }} cloud={Boolean(account)} />}
+        {view === 'data' && <div className="data-page"><section className="panel import-panel"><div className="panel-heading"><div><span className="panel-kicker">CSV IMPORT</span><h2>Bring in the daily close</h2><p>Upload one file for each source. Each new file replaces that sourceâ€™s current records.</p></div><span className="local-badge"><i /> {account ? 'SYNCED TO CLOUD' : 'ON THIS DEVICE'}</span></div><div className="source-card-list">{Object.keys(SOURCE_NAMES).map(type => <SourceCard key={type} type={type} count={sourceCounts[type]} onUpload={uploadSource} onTemplate={downloadTemplate} cloud={Boolean(account)} />)}</div><div className="format-note"><b>Required columns</b>{Object.entries(SOURCE_FIELDS).map(([type, fields]) => <p key={type}><span>{SOURCE_NAMES[type]}</span><code>{fields}</code></p>)}</div></section><aside className="data-aside"><section className="panel rules-summary"><span className="panel-kicker">HOW FLAGS WORK</span><h2>One daily picture, three records.</h2><p>Expected usage comes from sold portions and recipe quantities. Recorded usage comes from opening stock, deliveries and closing counts.</p><div className="rule-equation">OPENING <i>ï¼‹</i> RECEIVED <i>âˆ’</i> CLOSING <i>ï¼</i> RECORDED USE</div><div className="rule-equation">SALES <i>Ã—</i> RECIPE <i>ï¼</i> EXPECTED USE</div><button type="button" className="text-button" onClick={() => setView('settings')}>Adjust review threshold â†’</button></section><section className="panel sample-panel"><span className="panel-kicker">TRY THE WORKSPACE</span><h3>Restore sample records</h3><p>Replace current imports and review statuses with fictional example data.</p><button type="button" className="outline-action" onClick={resetSample}>Restore sample workspace</button></section></aside></div>}
+
+        {view === 'reports' && <section className="panel report-panel"><div className="panel-heading"><div><span className="panel-kicker">CURRENT WORKSPACE</span><h2>Inventory exception report</h2><p>Includes source evidence, variance calculations and the current review state.</p></div><button type="button" className="primary-action" onClick={exportReport}>â†“ Download CSV</button></div><ExceptionTable records={filtered} reviews={reviews} activeId={activeId} onSelect={id => { setActiveId(id); setView('exceptions'); }} /><p className="report-note">The exported file contains the filtered exception list only.</p></section>}
+
+        {view === 'help' && <div className="help-grid"><section className="panel help-card"><span className="panel-kicker">GET STARTED</span><h2>Set up your inventory review</h2><ol><li><b>Add locations and stock counts.</b> Enter a stock record; saving it creates the location and item in your workspace.</li><li><b>Add sales and delivery records.</b> Reuse the same date, location, item and unit so records match.</li><li><b>Review exceptions.</b> Adjust the threshold, assign a manager and record the decision.</li></ol><button type="button" className="primary-action" onClick={() => setView('data')}>ï¼‹ Set up locations & inventory</button></section><section className="panel help-card"><span className="panel-kicker">HELP & SUPPORT</span><h2>Need help setting up?</h2><p>Use Contact from the product footer to reach support. Donâ€™t include passwords or sensitive customer details.</p><button type="button" className="outline-action" onClick={() => { window.location.hash = '#/contact'; }}>Contact support â†’</button><button type="button" className="text-button" onClick={() => setView('settings')}>Open review rules</button></section></div>}
+        {view === 'settings' && <div className="settings-grid"><section className="panel threshold-panel"><span className="panel-kicker">EXCEPTION THRESHOLD</span><h2>When should usage be flagged?</h2><p>Flag an item when recorded usage differs from expected usage by this amount or more. Invoice and delivery mismatches and missing records are always flagged.</p><label className="threshold-control"><input type="range" min="1" max="30" value={threshold} onChange={event => setThreshold(Number(event.target.value))} /><span>{threshold}%</span></label><div className="threshold-scale"><span>1% Â· Sensitive</span><span>30% Â· Strict</span></div><div className="threshold-result"><span>Exceptions at this threshold</span><b>{exceptions.length}</b></div></section><section className="panel workspace-settings"><span className="panel-kicker">WORKSPACE</span><h2>{account ? 'Cloud data & privacy' : 'Local data & privacy'}</h2><ul>{account ? <><li>Source files are read in this browser and saved to your Supabase workspace.</li><li>Your account can access its own workspace record.</li><li>No restaurant POS or supplier system is connected.</li></> : <><li>Source files are read in this browser.</li><li>Review statuses are saved in local browser storage.</li><li>Sign in with Supabase to sync across devices.</li></>}</ul><button type="button" className="outline-action" onClick={resetSample}>Restore sample workspace</button></section></div>}
+      </section>
+      <footer className="legal-workspace-footer"><span><mark>[Legal business name]</mark> Â· <mark>[Full business address]</mark></span><span><a href="#/privacy" target="_blank" rel="noreferrer">Privacy</a><a href="#/terms" target="_blank" rel="noreferrer">Terms</a><a href="#/refund" target="_blank" rel="noreferrer">Refunds</a><a href="#/about" target="_blank" rel="noreferrer">About</a><a href="#/contact" target="_blank" rel="noreferrer">Contact</a><a href="#/pricing" target="_blank" rel="noreferrer">Pricing</a></span></footer>
+    </main>
+    {toast && <div className="toast" role="status"><i />{toast}</div>}
+  </div>;
+}
+
+export default function App() {
+  const [screen, setScreen] = useState('landing');
+  const [page, setPage] = useState(() => window.location.hash.startsWith('#/') ? window.location.hash.slice(2) : '');
+  const [account, setAccount] = useState(null);
+  const [authChecked, setAuthChecked] = useState(false);
+  const [passwordRecovery, setPasswordRecovery] = useState(false);
+
+  useEffect(() => {
+    if (!supabase) { setAuthChecked(true); return undefined; }
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      setAccount(session?.user ?? null);
+      if (_event === 'PASSWORD_RECOVERY') { setPasswordRecovery(true); setScreen('auth'); }
+      if (_event === 'SIGNED_OUT') { setPasswordRecovery(false); setScreen('landing'); }
+      setAuthChecked(true);
+    });
+    return () => subscription.unsubscribe();
+  }, []);
+
+  useEffect(() => {
+    const syncPage = () => setPage(window.location.hash.startsWith('#/') ? window.location.hash.slice(2) : '');
+    window.addEventListener('hashchange', syncPage);
+    return () => window.removeEventListener('hashchange', syncPage);
+  }, []);
+
+  if (page) return <><LegalPages page={page} /><CookieConsent /></>;
+  if (!authChecked) return <><div className="auth-loading"><img src="/brand/next-action-studio-icon-dark.svg" alt="" /><span>Loading workspaceâ€¦</span></div><CookieConsent /></>;
+  if (screen === 'workspace') return <><Workspace onHome={() => setScreen('landing')} account={account} onLogout={async () => { await signOut(); setAccount(null); setScreen('landing'); }} /><CookieConsent /></>;
+  if (screen === 'auth') return <><AuthScreen recovery={passwordRecovery} onBack={() => { setPasswordRecovery(false); setScreen('landing'); }} onAuthenticated={user => { setPasswordRecovery(false); setAccount(user); setScreen('workspace'); }} onRecoveryComplete={user => { setPasswordRecovery(false); setAccount(user); setScreen('workspace'); }} onTrySample={() => { setPasswordRecovery(false); setScreen('workspace'); }} /><CookieConsent /></>;
+  return <><LandingPage onTrySample={() => { window.umami?.track('sample_workspace_opened'); setScreen('workspace'); }} onSignIn={() => { window.umami?.track('sign_in_opened'); setScreen('auth'); }} /><CookieConsent /></>;
+}
