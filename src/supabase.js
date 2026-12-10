@@ -29,8 +29,23 @@ export async function signIn(email, password) {
   return data.user;
 }
 
+export async function sendPasswordReset(email) {
+  const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), {
+    redirectTo: window.location.origin,
+  });
+  if (error) throw error;
+}
+
+export async function updatePassword(password) {
+  const { data, error } = await supabase.auth.updateUser({ password });
+  if (error) throw error;
+  return data.user;
+}
+
 export async function signOut() {
-  if (supabase) await supabase.auth.signOut();
+  if (!supabase) return;
+  const { error } = await supabase.auth.signOut();
+  if (error) throw new Error('Could not end the Supabase session. Try again.');
 }
 
 export async function loadCloudWorkspace(userId) {
