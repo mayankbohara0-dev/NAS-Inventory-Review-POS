@@ -11,6 +11,8 @@ npm run dev
 
 `npm run build` creates `dist/` and refreshes `preview.html`.
 
+Run `npm run test:input` to check CSV limits, field validation and safe spreadsheet exports.
+
 Production builds require a valid `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`; the Vite config rejects missing/placeholders and known secret/service-role keys. Development mode can still run the browser-only sample workspace without cloud configuration.
 
 ## Workspace data
@@ -25,11 +27,11 @@ CSV columns:
 
 ## Supabase cloud setup
 
-Run `supabase/migrations/20261209180000_inventory_workspace.sql` in the product project's Supabase SQL Editor. Configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env.local` from `.env.example`. Use only the publishable key in browser code. Never expose Supabase secret/service-role or JWT signing keys. Configure email confirmation, SMTP, redirect URLs, backups, retention and region before customer use.
+Apply every `supabase/migrations/*.sql` file in timestamp order in the product project's Supabase SQL Editor. Configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env.local` from `.env.example`. Use only the publishable key in browser code. Never expose Supabase secret/service-role or JWT signing keys. Configure email confirmation, SMTP, redirect URLs, auth rate limits, MFA, CORS, backups, retention and region before customer use.
 
 For local secret scanning, install Gitleaks and run `git config core.hooksPath .githooks`. GitHub Actions scans pushes, pull requests and full Git history.
 
-Each account currently has one owner-scoped JSON workspace (2 MB maximum). Sample workspaces save in browser local storage; signed-in workspaces sync to Supabase. Local sample data is fictional and does not copy into a new account.
+Each account currently has one owner-scoped JSON workspace (2 MB maximum), with at most 5,000 rows per source and 512 KB per CSV. Sample workspaces save in browser local storage; signed-in workspaces sync to Supabase. Local sample data is fictional and does not copy into a new account. Configure HTTPS and security headers at the selected hosting provider before launch; this repository does not identify that provider.
 
 ## Current boundary
 
