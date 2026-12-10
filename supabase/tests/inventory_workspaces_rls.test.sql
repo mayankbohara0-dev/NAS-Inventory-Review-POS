@@ -88,6 +88,23 @@ begin
   exception when insufficient_privilege then
     null;
   end;
+
+  begin
+    update public.inventory_workspaces
+    set payload = jsonb_build_object(
+      'data', jsonb_build_object(
+        'sales', (select jsonb_agg('{}'::jsonb) from generate_series(1, 5001)),
+        'stock', '[]'::jsonb,
+        'deliveries', '[]'::jsonb
+      ),
+      'reviews', '{}'::jsonb,
+      'threshold', 8
+    )
+    where owner = current_setting('app.test_user_b_id')::uuid;
+    raise exception 'oversized workspace source was accepted';
+  exception when check_violation then
+    null;
+  end;
 end;
 $$;
 

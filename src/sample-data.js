@@ -31,6 +31,9 @@ export const CSV_TEMPLATES = {
 const normalize = value => String(value ?? '').trim().toLowerCase().replace(/^location\s+/, '');
 const number = value => Number.isFinite(Number(value)) ? Number(value) : 0;
 const itemKey = row => [normalize(row.date), normalize(row.location), normalize(row.item)].join('::');
+export const MAX_IMPORT_ROWS = 5000;
+export const MAX_IMPORT_BYTES = 512 * 1024;
+const MAX_QUANTITY = 1_000_000_000;
 
 export function calculateExceptions(data, threshold = 8) {
   const rows = new Map();
@@ -112,6 +115,7 @@ export function calculateExceptions(data, threshold = 8) {
 }
 
 export function parseCsv(text, sourceType) {
+  if (typeof text !== 'string' || text.length > MAX_IMPORT_BYTES || text.includes('\0')) throw new Error('This CSV is too large or is not plain text.');
   const rows = [];
   let row = [];
   let field = '';
@@ -127,12 +131,18 @@ export function parseCsv(text, sourceType) {
     } else if ((char === '\n' || char === '\r') && !quoted) {
       if (char === '\r' && input[i + 1] === '\n') i += 1;
       row.push(field.trim());
-      if (row.some(Boolean)) rows.push(row);
+      if (row.some(Boolean)) {
+        rows.push(row);
+        if (rows.length > MAX_IMPORT_ROWS + 1) throw new Error(`A CSV can contain at most ${MAX_IMPORT_ROWS} data rows.`);
+      }
       row = []; field = '';
     } else field += char;
   }
   row.push(field.trim());
-  if (row.some(Boolean)) rows.push(row);
+  if (row.some(Boolean)) {
+    rows.push(row);
+    if (rows.length > MAX_IMPORT_ROWS + 1) throw new Error(`A CSV can contain at most ${MAX_IMPORT_ROWS} data rows.`);
+  }
   if (quoted) throw new Error('This CSV has an unclosed quotation mark.');
   if (rows.length < 2) throw new Error('Add a header row and at least one data row.');
 
@@ -142,17 +152,27 @@ export function parseCsv(text, sourceType) {
     stock: ['date', 'location', 'item', 'opening_qty', 'closing_qty', 'unit'],
     deliveries: ['date', 'location', 'item', 'received_qty', 'invoice_qty', 'unit'],
   }[sourceType];
-  const missing = required.filter(header => !headers.includes(header));
-  if (missing.length) throw new Error(`Missing required columns: ${missing.join(', ')}.`);
+  if (!required) throw new Error('Choose a supported CSV type.');
+  if (new Set(headers).size !== headers.length || headers.length !== required.length || required.some(header => !headers.includes(header))) {
+    throw new Error(`Use exactly these columns: ${required.join(', ')}.`);
+  }
 
   const parsed = rows.slice(1).map((values, index) => {
+    if (values.length !== headers.length) throw new Error(`Row ${index + 2}: the number of values does not match the header.`);
     const record = Object.fromEntries(headers.map((header, column) => [header, values[column] ?? '']));
     for (const fieldName of ['date', 'location', 'item', 'unit']) {
       if (!String(record[fieldName] ?? '').trim()) throw new Error(`Row ${index + 2}: ${fieldName} is required.`);
     }
+    const parsedDate = new Date(`${record.date}T00:00:00.000Z`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(record.date) || !Number.isFinite(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== record.date) {
+      throw new Error(`Row ${index + 2}: date must be a valid YYYY-MM-DD date.`);
+    }
+    for (const [fieldName, max] of [['location', 100], ['item', 120], ['unit', 20]]) {
+      if (record[fieldName].length > max) throw new Error(`Row ${index + 2}: ${fieldName} is too long.`);
+    }
     for (const fieldName of required.filter(header => !['date', 'location', 'item', 'unit'].includes(header))) {
-      if (record[fieldName] === '' || !Number.isFinite(Number(record[fieldName])) || Number(record[fieldName]) < 0) {
-        throw new Error(`Row ${index + 2}: ${fieldName} must be a non-negative number.`);
+      if (record[fieldName] === '' || !Number.isFinite(Number(record[fieldName])) || Number(record[fieldName]) < 0 || Number(record[fieldName]) > MAX_QUANTITY) {
+        throw new Error(`Row ${index + 2}: ${fieldName} must be between 0 and ${MAX_QUANTITY}.`);
       }
       record[fieldName] = Number(record[fieldName]);
     }
@@ -163,7 +183,11 @@ export function parseCsv(text, sourceType) {
 
 export function exceptionsToCsv(exceptions) {
   const headers = ['date', 'location', 'item', 'expected_use', 'recorded_use', 'variance', 'variance_percent', 'unit', 'reasons', 'review_status'];
-  const escape = value => `"${String(value ?? '').replaceAll('"', '""')}"`;
+  const escape = value => {
+    const text = String(value ?? '');
+    const safe = typeof value === 'string' && /^[\t\r\n ]*[=+\-@]/.test(value) ? `'${text}` : text;
+    return `"${safe.replaceAll('"', '""')}"`;
+  };
   const lines = exceptions.map(row => [row.date, row.location, row.item, row.expected ?? '', row.actual ?? '', row.variance ?? '', row.variancePct?.toFixed(1) ?? '', row.unit, row.reasons.join('; '), row.reviewed ? 'reviewed' : 'open'].map(escape).join(','));
   return [headers.join(','), ...lines].join('\r\n');
 }

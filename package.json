@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/create-file-preview.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:input": "node scripts/test-input-validation.mjs"
   },
   "dependencies": {
     "@sentry/browser": "^11.25.0",
