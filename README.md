@@ -11,6 +11,8 @@ npm run dev
 
 `npm run build` creates `dist/` and refreshes `preview.html`.
 
+Production builds require a valid `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`; the Vite config rejects missing/placeholders and known secret/service-role keys. Development mode can still run the browser-only sample workspace without cloud configuration.
+
 ## Workspace data
 
 In **Manage data**, add records manually or import CSVs. A manual stock count creates a location/item as part of that record; use the same date, location, item and unit in sales and delivery records to compare them. CSV import replaces all current records for that one source. Templates are available in the workspace.
@@ -24,6 +26,8 @@ CSV columns:
 ## Supabase cloud setup
 
 Run `supabase/migrations/20261209180000_inventory_workspace.sql` in the product project's Supabase SQL Editor. Configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env.local` from `.env.example`. Use only the publishable key in browser code. Never expose Supabase secret/service-role or JWT signing keys. Configure email confirmation, SMTP, redirect URLs, backups, retention and region before customer use.
+
+For local secret scanning, install Gitleaks and run `git config core.hooksPath .githooks`. GitHub Actions scans pushes, pull requests and full Git history.
 
 Each account currently has one owner-scoped JSON workspace (2 MB maximum). Sample workspaces save in browser local storage; signed-in workspaces sync to Supabase. Local sample data is fictional and does not copy into a new account.
 
