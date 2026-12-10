@@ -1,0 +1,3 @@
+.auth-loading{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#f0f0ee;color:#777770;font:10px var(--mono)}
+.auth-loading img{width:42px;height:42px;border-radius:12px;animation:auth-pulse 1.2s ease-in-out infinite alternate}
+@keyframes auth-pulse{to{opacity:.45;transform:scale(.94)}}
